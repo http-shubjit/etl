@@ -1,0 +1,12 @@
+<expenses>
+    <expenseRecord>
+        <empId>100</empId>
+        <expense>45.50</expense>
+        <purchaseItem>Office Supplies</purchaseItem>
+    </expenseRecord>
+    <expenseRecord>
+        <empId>101</empId>
+        <expense>1200.00</expense>
+        <purchaseItem>Laptop</purchaseItem>
+    </expenseRecord>
+</expenses>
